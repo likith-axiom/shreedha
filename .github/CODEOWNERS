@@ -1,1 +1,5 @@
 * @likith-axiom
+
+# Explicitly protect GitHub configuration files
+/.github/ @likith-axiom
+/.github/CODEOWNERS @likith-axiom
